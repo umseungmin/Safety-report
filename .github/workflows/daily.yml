@@ -1,0 +1,28 @@
+name: Daily Safety Report
+
+on:
+  schedule:
+    # UTC 22:00 = 한국 시간(KST) 매일 오전 07:00
+    - cron: '0 22 * * *'
+  workflow_dispatch: # 필요할 때 수동으로도 실행할 수 있는 버튼 생성
+
+jobs:
+  run-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 코드 가져오기
+        uses: actions/checkout@v3
+
+      - name: 파이썬 환경 설정
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: 라이브러리 설치
+        run: pip install requests beautifulsoup4
+
+      - name: 자동화 스크립트 실행
+        env:
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          SENDER_PASSWORD: ${{ secrets.SENDER_PASSWORD }}
+        run: python auto_report.py
