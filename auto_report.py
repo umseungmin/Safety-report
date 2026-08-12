@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 # ==========================================
 SENDER_EMAIL = os.environ.get('SENDER_EMAIL')
 SENDER_PASSWORD = os.environ.get('SENDER_PASSWORD')
-RECEIVER_EMAIL = os.environ.get('RECEIVER_EMAIL', 'target_email@company.com') # 수신자 메일 주소
+RECEIVER_EMAIL = os.environ.get('RECEIVER_EMAIL', 'sum@koreanair.com') # 수신자 메일 주소
 
 HISTORY_FILE = "sent_history.json"
 
