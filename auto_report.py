@@ -194,7 +194,7 @@ def send_report_email(media_issues, gov_issues, sent_history):
     # 메일 발송 시각 (KST 07:30 기준 표기)
     now_kst = datetime.utcnow() + timedelta(hours=9)
     review_time = now_kst.strftime('%Y년 %m월 %d일 %H:%M 기준')
-    subject = "안전보건관련 DAILY ISSUE 보고"
+    subject = "산업안전보건 Daily Issue"
 
     html_content = f"""
     <!DOCTYPE html>
@@ -211,7 +211,7 @@ def send_report_email(media_issues, gov_issues, sent_history):
                     검토 일시 : {review_time} (데이터 검토: 전일 17:00 ~ 금일 06:30)
                 </div>
                 <h1 style="margin: 0; font-size: 20px; font-weight: 700; color: #ffffff;">
-                    안전보건관련 DAILY ISSUE 보고
+                    산업안전보건 Daily Issue
                 </h1>
             </div>
 
@@ -302,7 +302,7 @@ def send_report_email(media_issues, gov_issues, sent_history):
                 <!-- 하단 관리자 서명 -->
                 <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #e2e8f0; text-align: right;">
                     <p style="margin: 0; font-size: 14px; font-weight: 700; color: #334155;">
-                        관리자 : 엄승민 과장
+                        문의 : 엄승민 과장
                     </p>
                 </div>
 
