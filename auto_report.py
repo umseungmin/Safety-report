@@ -379,7 +379,7 @@ def send_report_email(media_issues, gov_issues, dart_issues, sent_history):
                 <!-- 하단 관리자 서명 -->
                 <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #e2e8f0; text-align: right;">
                     <p style="margin: 0; font-size: 14px; font-weight: 700; color: #334155;">
-                        관리자 : 엄승민 과장
+                        엄승민 드림 
                     </p>
                 </div>
 
