@@ -20,7 +20,7 @@ HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 }
 
-TARGET_KEYWORDS = ['산업안전보건', '중대재해', '산업재해', '산업안전', '산재예방', '안전보건']
+TARGET_KEYWORDS = ['산업안전보건', '중대재해', '산업재해', '산업안전', '산재예방', '안전보건','근로자 사고']
 
 # ==========================================
 # 1. 중복 수집 방지(이력 관리) 함수
